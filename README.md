@@ -88,7 +88,7 @@ Final-year CSE student at **Government College of Technology, Coimbatore**, focu
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4A6FA5?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-tau-bay-55.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4A6FA5?style=for-the-badge&logo=vercel&logoColor=white)](https://srirammmm.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4A6FA5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sriram-murugesan)
 
 </div>
