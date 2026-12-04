@@ -86,8 +86,11 @@ Final-year CSE student at **Government College of Technology, Coimbatore**, focu
 
 ## 📫 Say hello
 
-[Portfolio](https://github.com/Sriram-murugesan/portfolio) · [GitHub](https://github.com/Sriram-murugesan)
+<div align="center">
 
-<!-- Add LinkedIn when ready: [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-4A6FA5?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-tau-bay-55.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4A6FA5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sriram-murugesan)
+
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:A9C1E3,50:C7D7EE,100:E8EEF7" alt="Footer" />
