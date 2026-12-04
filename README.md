@@ -26,10 +26,17 @@ Final-year CSE student at **Government College of Technology, Coimbatore**, focu
 
 <div align="center">
 
-![AI Products](https://img.shields.io/badge/AI_Products-4A6FA5?style=for-the-badge&labelColor=2B3A55)
-![RAG](https://img.shields.io/badge/RAG-6C8EBF?style=for-the-badge&labelColor=2B3A55)
-![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-7FA3C7?style=for-the-badge&labelColor=2B3A55)
-![Docker](https://img.shields.io/badge/Docker-8FB3D1?style=for-the-badge&labelColor=2B3A55)
+![Python](https://img.shields.io/badge/Python-4A6FA5?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-4A6FA5?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4A6FA5?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-4A6FA5?style=for-the-badge&logo=react&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-4A6FA5?style=for-the-badge&logo=docker&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-4A6FA5?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-4A6FA5?style=for-the-badge&logo=langchain&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-4A6FA5?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-4A6FA5?style=for-the-badge)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-4A6FA5?style=for-the-badge)
+![AI Products](https://img.shields.io/badge/AI_Products-4A6FA5?style=for-the-badge)
 
 </div>
 
@@ -46,13 +53,13 @@ Final-year CSE student at **Government College of Technology, Coimbatore**, focu
       <sub>Agents · RAG · Streaming · Docker</sub>
     </td>
     <td width="33%" valign="top">
-      <h3>🛟 <a href="https://github.com/Sriram-murugesan/asre">ASRE</a></h3>
+      <h3>🛟 <a href="https://github.com/Sriram-murugesan/ASRE">ASRE</a></h3>
       Agentic Support Resolution Engine: a multi-agent customer support system with its own evaluation harness for routing, tool use, retrieval and escalation safety.
       <br/><br/>
       <sub>Multi-agent · Evals · RAG</sub>
     </td>
     <td width="33%" valign="top">
-      <h3>🐾 <a href="https://github.com/Sriram-murugesan/paw-workspace">Paw Workspace</a></h3>
+      <h3>🐾 <a href="https://github.com/Sriram-murugesan/PAW">Paw Workspace</a></h3>
       Currently in progress. A workspace product I'm building in the open.
       <br/><br/>
       <sub>In progress 🌱</sub>
@@ -68,8 +75,10 @@ Final-year CSE student at **Government College of Technology, Coimbatore**, focu
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sriram-murugesan&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6FA5&icon_color=6C8EBF&text_color=7A8BA6" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram-murugesan&layout=compact&hide_border=true&bg_color=00000000&title_color=4A6FA5&text_color=7A8BA6" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=Sriram-murugesan&theme=transparent&hide_border=true&ring=6C8EBF&fire=6C8EBF&currStreakLabel=4A6FA5&currStreakNum=4A6FA5&sideNums=4A6FA5&sideLabels=7A8BA6&dates=7A8BA6" alt="GitHub streak" />
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sriram-murugesan&theme=default" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sriram-murugesan&theme=default" alt="Top languages" />
 
 </div>
 
@@ -77,6 +86,8 @@ Final-year CSE student at **Government College of Technology, Coimbatore**, focu
 
 ## 📫 Say hello
 
-[LinkedIn](#) · [Portfolio](#)
+[Portfolio](https://github.com/Sriram-murugesan/portfolio) · [GitHub](https://github.com/Sriram-murugesan)
+
+<!-- Add LinkedIn when ready: [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:A9C1E3,50:C7D7EE,100:E8EEF7" alt="Footer" />
