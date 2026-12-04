@@ -1,50 +1,82 @@
-# Hi, I'm Sriram 👋
+<!-- Soft animated header -->
+<div align="center">
 
-**AI/ML Engineer (in progress) | Final-year CSE, Government College of Technology, Coimbatore**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:E8EEF7,50:C7D7EE,100:A9C1E3&text=Hi%2C%20I'm%20Sriram&fontColor=2B3A55&fontSize=46&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Building%20things%20that%20ship&descColor=4A5B78&descSize=16&descAlignY=58" alt="Header" />
 
-I build production-style AI systems — multi-agent LLM pipelines, RAG systems, and backend infrastructure — and ship them end-to-end rather than stopping at prototypes.
+<a href="https://github.com/Sriram-murugesan">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=1200&color=4A6FA5&center=true&vCenter=true&width=560&lines=I+build+AI+products+end-to-end;Agentic+workflows+%C2%B7+RAG+%C2%B7+Docker;Calm+code%2C+shipped+to+real+users" alt="Typing intro" />
+</a>
 
-- 🔭 Currently building **Career Compass** — a job-seeking platform powered by a 7-agent AI pipeline (TanStack Start + FastAPI + LangGraph + Groq + Redis + Celery + Postgres/pgvector)
-- 🧠 Focus areas: **LLM Agents · RAG · LangGraph multi-agent systems · FastAPI backends · Fine-tuning**
-- 💼 Interned at **Yellow Network**, building a production AI system commercially sold to external clients
-- 🎤 Recently spoke at **Login'26** (CSEA, GCT) on a build-first approach to learning AI/ML
-- 📫 Reach me on [LinkedIn](#) · [Portfolio](#)
+</div>
 
----
+<br/>
 
-## 🛠️ Tech Stack
+## 🌿 About
 
-**AI/ML:** LangGraph · LLM Agents · RAG (FAISS, pgvector, hybrid search) · LoRA/QLoRA fine-tuning · Groq (LLaMA) · Transformers & Attention
-**Backend:** FastAPI · SQLAlchemy 2.0 · PostgreSQL · Redis · Celery · Docker
-**Frontend:** React · Next.js · TanStack Start
-**Tools:** Git · Alembic · Razorpay/Cashfree integrations · Docker Compose
+Final-year CSE student at **Government College of Technology, Coimbatore**, focused on building AI products that work in the real world, not just in notebooks.
 
----
+- 🧭 **Shipped:** Career Compass, a 7-agent job-seeking platform, built and finished end-to-end
+- 🐾 **Building now:** Paw Workspace
+- 💼 **Interned at Yellow Network**, on a production AI system sold commercially to external clients
+- 🌱 **Open to AI/ML Engineer roles**
 
-## 🚀 Featured Projects
+<br/>
 
-### [Journal Paper Generator](https://github.com/sri-ram-53/journal)
-4-agent LangGraph pipeline (Ingestion → Drafting → Citation → Export) that auto-generates formatted research papers from raw notes. FastAPI + Groq + React/Vite, exports to `.docx` via python-docx, containerized with Docker.
+## 🛠️ What I Work With
 
-### [Lab Report Explainer](https://github.com/sri-ram-53/lab-report)
-4-agent pipeline (OCR → Extraction → Explainer → Safety Guardrail) that turns medical lab reports into plain-language explanations with Tamil text-to-speech output. Tesseract OCR + LangGraph + Piper TTS, fully containerized.
+<div align="center">
 
-### Jaya's Parlour Backend
-Production-ready FastAPI backend for a salon booking platform — SQLAlchemy 2.0, PostgreSQL, Redis, Razorpay payments, Docker on Oracle Cloud. Full ERD, five module schemas, Alembic migrations, verified end-to-end.
+![AI Products](https://img.shields.io/badge/AI_Products-4A6FA5?style=for-the-badge&labelColor=2B3A55)
+![RAG](https://img.shields.io/badge/RAG-6C8EBF?style=for-the-badge&labelColor=2B3A55)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-7FA3C7?style=for-the-badge&labelColor=2B3A55)
+![Docker](https://img.shields.io/badge/Docker-8FB3D1?style=for-the-badge&labelColor=2B3A55)
 
-### ASRE — Agentic Support Resolution Engine
-LangGraph multi-agent customer support system with a custom 5-metric evaluation harness: routing accuracy, tool-call accuracy, tool-argument accuracy, retrieval recall@k, and escalation safety rate.
+</div>
 
-### Career Compass *(in progress)*
-7-agent AI job-seeking platform with auth-first architecture and SSE streaming. Stack: TanStack Start, FastAPI, LangGraph, Groq, Redis, Celery, Postgres/pgvector.
+<br/>
 
----
+## ✨ Featured Projects
 
-## 📊 GitHub Stats
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧭 <a href="https://github.com/Sriram-murugesan/career-compass">Career Compass</a></h3>
+      A complete AI job-seeking platform powered by a 7-agent pipeline, with auth-first design and live streaming responses.
+      <br/><br/>
+      <sub>Agents · RAG · Streaming · Docker</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛟 <a href="https://github.com/Sriram-murugesan/asre">ASRE</a></h3>
+      Agentic Support Resolution Engine: a multi-agent customer support system with its own evaluation harness for routing, tool use, retrieval and escalation safety.
+      <br/><br/>
+      <sub>Multi-agent · Evals · RAG</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🐾 <a href="https://github.com/Sriram-murugesan/paw-workspace">Paw Workspace</a></h3>
+      Currently in progress. A workspace product I'm building in the open.
+      <br/><br/>
+      <sub>In progress 🌱</sub>
+    </td>
+  </tr>
+</table>
 
-![Sriram's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sriram-murugesan&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram-murugesan&layout=compact)
+**Also built:** 💪 Gym Broo · 🎯 Focus Guard
 
----
+<br/>
 
-*Building in public. Currently open to AI/ML Engineer roles.*
+## 📊 Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sriram-murugesan&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6FA5&icon_color=6C8EBF&text_color=7A8BA6" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram-murugesan&layout=compact&hide_border=true&bg_color=00000000&title_color=4A6FA5&text_color=7A8BA6" alt="Top languages" />
+
+</div>
+
+<br/>
+
+## 📫 Say hello
+
+[LinkedIn](#) · [Portfolio](#)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:A9C1E3,50:C7D7EE,100:E8EEF7" alt="Footer" />
